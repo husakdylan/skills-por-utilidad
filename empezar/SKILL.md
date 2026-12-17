@@ -50,6 +50,27 @@ línea («esto es web, uso las skills de web») y seguí.
 Las skills de General acompañan a cualquier proyecto: preguntar antes
 de diseñar o cambiar, y preview con OK antes de publicar.
 
+## Antes de empezar: gastar menos tokens
+
+Con la utilidad elegida y antes de trabajar, recomendá en pocas
+líneas lo necesario para gastar menos tokens en este proyecto.
+Cada recomendación va con su porqué: qué es y en qué ahorra, en la
+misma línea. Sin porqué, no se recomienda. Por ejemplo:
+«Graphify — mapa del código, así no leo archivos enteros cada vez».
+
+- Solo las skills de esta utilidad y `ahorrar-tokens` — porque
+  cargar todo el repo gasta contexto en reglas que no se usan.
+- Si el proyecto ya es grande, una herramienta de mapa del código
+  (como Graphify, en `CATALOGO.md`) — porque evita leer archivos
+  enteros cada vez; avisar si pide registrarse o pagar.
+- Un archivo corto de contexto del proyecto (qué es, cómo se corre,
+  decisiones tomadas) — porque ahorra re-explicarlo en cada sesión.
+- Trabajar por tandas con verificación — porque un cambio enorme
+  que sale mal se rehace entero y cuesta el doble.
+
+Recomendar solo lo que aplica a este proyecto; si ya está todo
+cubierto, decirlo en una línea y seguir.
+
 ## Reglas
 
 - Una utilidad por vez: no mezcles skills de otra carpeta sin avisar
