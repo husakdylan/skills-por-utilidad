@@ -19,8 +19,12 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 
 ## Aplicaciones — apps de escritorio
 
-En construcción: captura y codificación por hardware en Windows,
-seguridad de claves de transmisión y rendimiento en PCs con poca RAM.
+- `windows-media-capture` — captura y codificación por hardware en
+  Windows, con los frames en la GPU y el código inseguro aislado.
+- `streaming-keys-security` — claves de transmisión tratadas como
+  contraseñas: cifradas localmente y con reconexión por destino.
+- `low-ram-performance` — presupuesto de memoria medido y buffers
+  compartidos para PCs con poca RAM.
 
 ## Edición — video, audio e imagen
 
