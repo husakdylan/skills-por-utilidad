@@ -1,3 +1,8 @@
+---
+name: copias-y-registro
+description: Copias de seguridad probadas restaurando y registro de acciones de quién hizo qué. Usar al cuidar datos y auditar una plataforma.
+---
+
 # Copias y Registro
 
 Copias de seguridad que sirven y registro de quién hizo qué.

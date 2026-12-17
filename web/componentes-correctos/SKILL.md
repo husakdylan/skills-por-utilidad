@@ -1,3 +1,8 @@
+---
+name: componentes-correctos
+description: Usar bien una biblioteca de componentes (botones, tarjetas, diálogos, menús, descripciones flotantes): componente oficial antes que hecho a mano, un solo sistema y estados completos en claro y oscuro, PC y celular. Usar al construir interfaces con componentes.
+---
+
 # Componentes Correctos
 
 Usar al construir interfaces con una biblioteca de componentes

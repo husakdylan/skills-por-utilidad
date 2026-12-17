@@ -1,3 +1,8 @@
+---
+name: editar-corto
+description: Pasar de una grabación cruda a un video corto vertical terminado (Short, Reel o TikTok) con un motor liviano en Python + ffmpeg: recorte vertical, corte de silencios, audio parejo y subtítulos. Usar al editar videos cortos.
+---
+
 # Editar Corto
 
 Pasar de una grabación cruda a un video corto vertical terminado (Short, Reel o TikTok), con un motor chico: un script en Python que usa solo ffmpeg. Sin navegador, sin servidor, sin suscripción.

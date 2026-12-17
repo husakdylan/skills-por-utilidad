@@ -1,3 +1,8 @@
+---
+name: streaming-keys-security
+description: Store and send stream keys, RTMP URLs and similar live-platform credentials safely: never in code, repo or logs, encrypted locally, independent reconnection per destination. Use in streaming apps that handle platform keys.
+---
+
 # Streaming Keys Security
 
 Use when an app stores or sends stream keys, RTMP URLs or similar

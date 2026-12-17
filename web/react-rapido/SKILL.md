@@ -1,3 +1,8 @@
+---
+name: react-rapido
+description: Escribir o revisar código React/Next.js rápido y simple: servidor primero, sin cascadas de pedidos, carga perezosa y medir antes de optimizar. Usar en proyectos React o Next.js.
+---
+
 # React Rápido
 
 Usar al escribir o revisar código React/Next.js buscando que cargue

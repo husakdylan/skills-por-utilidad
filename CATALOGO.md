@@ -59,3 +59,13 @@ Todavía sin referencias externas; las skills propias están en `aplicaciones/`.
 - [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills) — pack completo para guionar, editar y publicar Shorts, Reels, TikTok y YouTube, con motor propio (MIT). `npx skills add Melvynx/video-agent-skills`
 - De `ConardLi/garden-skills` (MIT): `motion-showreel` (video corto generado por código), `web-video-presentation` (presentaciones web grabables como video), `gpt-image-2` (imágenes), `figure-studio` (diagramas) y `sound-studio` (sonido).
   Fuente: https://github.com/ConardLi/garden-skills
+
+## Legal
+
+- Plugin `legal` de Anthropic (Apache-2.0) — revisar contratos,
+  clasificar NDAs, cumplimiento y riesgo.
+  Fuente: https://github.com/anthropics/knowledge-work-plugins
+- `anthropics/claude-for-legal` (Apache-2.0) — suite por área:
+  comercial, privacidad, laboral, propiedad intelectual y más.
+  Todo borrador para revisión de un abogado, no asesoramiento legal.
+  Fuente: https://github.com/anthropics/claude-for-legal

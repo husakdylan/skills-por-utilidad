@@ -1,3 +1,8 @@
+---
+name: revisar-archivos
+description: Verificar que un archivo que vino de otro lado sea lo que dice ser y no traiga virus ni cosas raras, sin ejecutarlo para probar. Usar antes de abrir, ejecutar o subir archivos externos.
+---
+
 # Revisar Archivos
 
 Antes de abrir, ejecutar o subir un archivo que vino de otro lado,

@@ -1,3 +1,8 @@
+---
+name: empezar
+description: Skill principal: preguntar para qué proyecto es (web, aplicaciones, edición, seguridad, administración o general) y cargar solo las skills de esa utilidad. Usar al empezar a trabajar con este repo de skills.
+---
+
 # Empezar
 
 Skill principal de este repo. Antes de trabajar, preguntá para qué
@@ -11,7 +16,8 @@ proyecto es y cargá solo las skills de esa utilidad.
 > 3. Edición de video, audio o imagen
 > 4. Seguridad (login, permisos, secretos)
 > 5. Administración (panel, usuarios, copias)
-> 6. Otra cosa / reglas de trabajo en general
+> 6. Legal (términos, privacidad, licencias)
+> 7. Otra cosa / reglas de trabajo en general
 
 Si ya se sabe por el contexto, no preguntes de nuevo: confirmá en una
 línea («esto es web, uso las skills de web») y seguí.
@@ -20,7 +26,7 @@ línea («esto es web, uso las skills de web») y seguí.
 
 - **Web** (`web/`): `identidad-propia`, `auditar-interfaz`,
   `react-rapido`, `componentes-correctos`,
-  `rendered_ui_verification`, `deployment_environment_verification`.
+  `rendered-ui-verification`, `deployment-environment-verification`.
 - **Aplicaciones** (`aplicaciones/`): `windows-media-capture`,
   `streaming-keys-security`, `low-ram-performance`,
   `publicar-windows`, `errores-claros`.
@@ -32,8 +38,9 @@ línea («esto es web, uso las skills de web») y seguí.
   `descargar-seguro`.
 - **Administración** (`administracion/`): `panel-claro`,
   `usuarios-sin-borrar`, `copias-y-registro`.
+- **Legal** (`legal/`): `legal-basico`.
 - **General** (`general/`): `preguntar-antes`, `subir-con-ok`,
-  `example_first_rule_clarification`, `ahorrar-tokens`, `antes-de-pagar`, y las externas
+  `example-first-rule-clarification`, `ahorrar-tokens`, `antes-de-pagar`, y las externas
   copiadas en
   `general/externas/` cuando hagan falta.
 

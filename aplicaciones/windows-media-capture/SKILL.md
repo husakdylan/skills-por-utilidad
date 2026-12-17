@@ -1,3 +1,8 @@
+---
+name: windows-media-capture
+description: Build a Windows desktop app that captures screen, windows, camera or audio and encodes video with hardware acceleration, keeping frames on the GPU. Use for Windows capture, recording or streaming apps.
+---
+
 # Windows Media Capture
 
 Use when building a Windows desktop app that captures screen, windows,

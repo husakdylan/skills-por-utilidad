@@ -5,16 +5,16 @@ Cada skill es una carpeta con un `SKILL.md`: copiala a tu proyecto
 (por ejemplo a `.agents/skills/`) o a la carpeta de skills de tu agente.
 
 **Empezá por `empezar/`**: es la skill principal. Pregunta para qué
-proyecto es (web, aplicaciones, edición, seguridad, administración o
+proyecto es (web, aplicaciones, edición, seguridad, administración, legal o
 general) y carga solo las
 skills de esa utilidad.
 
 ## Web — páginas y aplicaciones web
 
-- `rendered_ui_verification` — verificar arreglos visuales en todas las
+- `rendered-ui-verification` — verificar arreglos visuales en todas las
   instancias y contextos (claro/oscuro, PC/mobile) y que producción
   coincida con el preview aprobado.
-- `deployment_environment_verification` — confirmar que local, preview
+- `deployment-environment-verification` — confirmar que local, preview
   y producción apuntan a la base y al proyecto correctos antes de probar.
 - `identidad-propia` — páginas con identidad propia, sin plantilla.
 - `auditar-interfaz` — auditar accesibilidad, claridad y responsive.
@@ -59,9 +59,13 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 - `usuarios-sin-borrar` — cuentas que se desactivan, no se borran.
 - `copias-y-registro` — copias probadas restaurando y registro de acciones.
 
+## Legal — términos, privacidad y licencias
+
+- `legal-basico` — lo legal básico de un proyecto, en simple y sin inventar.
+
 ## General — reglas de trabajo
 
-- `example_first_rule_clarification` — confirmar a qué se refiere un pedido
+- `example-first-rule-clarification` — confirmar a qué se refiere un pedido
   ambiguo con un ejemplo concreto antes de ofrecer opciones o implementar.
 - `preguntar-antes` — preguntas con recomendación antes de diseñar o cambiar.
 - `subir-con-ok` — preview y aprobación antes de publicar.

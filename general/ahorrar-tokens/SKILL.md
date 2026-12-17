@@ -1,3 +1,8 @@
+---
+name: ahorrar-tokens
+description: Trabajar bien gastando menos contexto: cargar solo lo necesario, leer la parte que hace falta y responder breve, sin recortar verificación ni seguridad. Usar siempre que el contexto importa.
+---
+
 # Ahorrar Tokens
 
 Trabajar bien gastando menos contexto: leer solo lo necesario y
