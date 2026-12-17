@@ -36,7 +36,7 @@ línea («esto es web, uso las skills de web») y seguí.
 - **Seguridad** (`seguridad/`): `login-seguro` (pregunta primero si
   la página o aplicación es cerrada o abierta), `permisos-por-rol`,
   `secretos-seguros`, `revisar-archivos`, `revisar-links`,
-  `descargar-seguro`.
+  `descargar-seguro`, `auditar-seguridad`, `probar-ataques`.
 - **Administración** (`administracion/`): `panel-claro`,
   `usuarios-sin-borrar`, `copias-y-registro`.
 - **Estudiar** (`estudiar/`): `roadmap`, `resumen-claro`, `practicar`,

@@ -66,6 +66,8 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 - `revisar-archivos` — verificar que un archivo no traiga virus ni cosas raras.
 - `revisar-links` — verificar que un enlace sea el sitio verdadero.
 - `descargar-seguro` — descargar de la terminal seguro y verificable.
+- `auditar-seguridad` — revisar todo junto y corregir por tandas.
+- `probar-ataques` — intentar hackear lo propio, arreglar y re-probar.
 
 ## Administración — panel, usuarios y copias
 

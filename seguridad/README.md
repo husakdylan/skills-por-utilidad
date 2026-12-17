@@ -8,3 +8,5 @@ Skills de seguridad para páginas y aplicaciones.
 - `revisar-archivos` — verificar archivos antes de abrirlos o subirlos.
 - `revisar-links` — analizar enlaces antes de abrirlos.
 - `descargar-seguro` — descargar de la terminal seguro y verificable.
+- `auditar-seguridad` — revisar todo junto y corregir por tandas.
+- `probar-ataques` — intentar hackear lo propio, arreglar y re-probar.
