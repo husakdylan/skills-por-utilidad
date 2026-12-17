@@ -1,6 +1,6 @@
 ---
 name: empezar
-description: "Skill principal: preguntar para qué proyecto es (web, aplicaciones, edición, seguridad, administración o general) y cargar solo las skills de esa utilidad. Usar al empezar a trabajar con este repo de skills."
+description: "Skill principal: preguntar para qué proyecto es (web, aplicaciones, edición, seguridad, administración, estudiar, legal o general), cargar solo las skills de esa utilidad y recomendar cómo gastar menos tokens, cada recomendación con su porqué. Usar al empezar a trabajar con este repo de skills."
 ---
 
 # Empezar
@@ -70,6 +70,18 @@ misma línea. Sin porqué, no se recomienda. Por ejemplo:
 
 Recomendar solo lo que aplica a este proyecto; si ya está todo
 cubierto, decirlo en una línea y seguir.
+
+## Antes de empezar: actualizado y avisos de terceros
+
+- Buscar si está todo actualizado: las skills instaladas del proyecto
+  y sus dependencias. Avisar qué tiene versión nueva o falla
+  conocida, con el porqué de actualizar, y actualizar solo con OK
+  del dueño — nunca de sorpresa en medio del trabajo.
+- Si se usa código, skills, imágenes o textos de terceros, agregar
+  sus avisos: crédito, licencia y enlace a la fuente, en el lugar
+  que corresponda (carpeta de la skill copiada, README o archivo de
+  avisos del proyecto). Sin licencia clara, no se copia: solo
+  referencia a la fuente oficial.
 
 ## Reglas
 

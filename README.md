@@ -20,8 +20,9 @@ la carpeta de skills de tu agente.
 
 **Empezá por `empezar/`**: es la skill principal. Pregunta para qué
 proyecto es (web, aplicaciones, edición, seguridad, administración, estudiar, legal o
-general) y carga solo las
-skills de esa utilidad.
+general), carga solo las skills de esa utilidad y, antes de trabajar,
+recomienda lo necesario para gastar menos tokens en ese proyecto,
+cada recomendación con su porqué.
 
 ## Web — páginas y aplicaciones web
 
