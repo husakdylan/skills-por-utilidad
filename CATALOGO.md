@@ -49,6 +49,12 @@ Otras colecciones generales, solo como referencia:
 - `TerminalSkills/skills` (Apache-2.0) — biblioteca de skills sueltas: PDF, Excel, seguridad, CI/CD y más.
   Fuente: https://github.com/TerminalSkills/skills
   Instalar una: `npx terminal-skills install <nombre>`
+- `Graphify-Labs/graphify` (Apache-2.0) — convierte un proyecto en un
+  mapa de cómo se conecta todo, para que el agente entienda el código
+  sin leerlo entero. Es una herramienta con skill: necesita Python y
+  se instala aparte, gratis sin tarjeta según su README.
+  Fuente: https://github.com/Graphify-Labs/graphify
+  Instalar: `uv tool install graphifyy` y después `graphify install`
 
 ## Aplicaciones
 
