@@ -61,6 +61,7 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 - `editar-corto` — grabación cruda a Short/Reel/TikTok con motor liviano (Python + ffmpeg).
 - `clips-desde-largo` — cortos que se entienden solos, desde un video largo.
 - `miniatura-clara` — portada que se entiende en chico.
+- `video-con-react` — videos programando con React, escena por componente.
 
 ## Seguridad — login, permisos y secretos
 
@@ -91,6 +92,7 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 ## Legal — términos, privacidad y licencias
 
 - `legal-basico` — lo legal básico de un proyecto, en simple y sin inventar.
+- `revisar-contratos` — qué firmás, riesgos y salida, en simple.
 
 ## General — reglas de trabajo
 
@@ -100,6 +102,7 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 - `subir-con-ok` — preview y aprobación antes de publicar.
 - `ahorrar-tokens` — leer solo lo necesario y responder lo que importa.
 - `antes-de-pagar` — avisar si pide registro o pago y recomendar con opciones.
+- `crear-skills` — crear o mejorar una skill propia y probarla.
 
 Externas copiadas con crédito en `general/externas/`: Matt Pocock y
 Ponytail. Referencia externa: [mattpocock/skills](https://github.com/mattpocock/skills),

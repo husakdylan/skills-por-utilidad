@@ -32,7 +32,7 @@ línea («esto es web, uso las skills de web») y seguí.
   `streaming-keys-security`, `low-ram-performance`,
   `publicar-windows`, `errores-claros`.
 - **Edición** (`edicion/`): `editar-corto`, `clips-desde-largo`,
-  `miniatura-clara`.
+  `miniatura-clara`, `video-con-react`.
 - **Seguridad** (`seguridad/`): `login-seguro` (pregunta primero si
   la página o aplicación es cerrada o abierta), `permisos-por-rol`,
   `secretos-seguros`, `revisar-archivos`, `revisar-links`,
@@ -41,9 +41,9 @@ línea («esto es web, uso las skills de web») y seguí.
   `usuarios-sin-borrar`, `copias-y-registro`.
 - **Estudiar** (`estudiar/`): `roadmap`, `resumen-claro`, `practicar`,
   `repasar`, `plan-de-estudio`.
-- **Legal** (`legal/`): `legal-basico`.
+- **Legal** (`legal/`): `legal-basico`, `revisar-contratos`.
 - **General** (`general/`): `preguntar-antes`, `subir-con-ok`,
-  `example-first-rule-clarification`, `ahorrar-tokens`, `antes-de-pagar`, y las externas
+  `example-first-rule-clarification`, `ahorrar-tokens`, `antes-de-pagar`, `crear-skills`, y las externas
   copiadas en
   `general/externas/` cuando hagan falta.
 

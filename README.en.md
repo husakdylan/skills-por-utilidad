@@ -63,6 +63,7 @@ External skills I use on web projects, from their official source:
   engine (Python + ffmpeg).
 - `clips-desde-largo` — shorts that stand on their own, from a long video.
 - `miniatura-clara` — a thumbnail that reads at small size.
+- `video-con-react` — videos coded with React, one scene per component.
 
 ## Security — login, permissions, and secrets
 
@@ -94,6 +95,7 @@ External skills I use on web projects, from their official source:
 
 - `legal-basico` — the basic legal side of a project, plainly and
   without inventing.
+- `revisar-contratos` — what you are signing, risks, and exit, plainly.
 
 ## General — working rules
 
@@ -106,6 +108,7 @@ External skills I use on web projects, from their official source:
 - `ahorrar-tokens` — read only what is needed, answer what matters.
 - `antes-de-pagar` — warn if something needs sign-up or payment, and
   recommend with options.
+- `crear-skills` — create or improve your own skill and test it.
 
 External skills copied with credit in `general/externas/`: Matt
 Pocock and Ponytail. External reference:
