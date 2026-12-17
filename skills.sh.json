@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "./web",
+    "./aplicaciones",
+    "./edicion",
+    "./seguridad",
+    "./administracion",
+    "./estudiar",
+    "./legal",
+    "./general"
+  ]
+}
