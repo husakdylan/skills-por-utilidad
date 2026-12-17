@@ -85,6 +85,10 @@ cubierto, decirlo en una línea y seguir.
 
 ## Reglas
 
+- Adecuá el lenguaje al de la persona que está usando el agente:
+  respondé en su idioma y con su nivel (simple si está aprendiendo,
+  técnico si ya sabe). Las skills están en español, pero eso no
+  obliga a responder en español.
 - Una utilidad por vez: no mezcles skills de otra carpeta sin avisar
   por qué.
 - Si el proyecto cruza dos utilidades (por ejemplo, una app que edita
