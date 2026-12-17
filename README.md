@@ -1,5 +1,24 @@
 # Skills por utilidad
 
+## In English
+
+Agent skills organized by use: web, apps, editing, security, admin,
+studying, legal, and general. Install them from your terminal:
+
+```bash
+npx skills add husakdylan/skills-por-utilidad
+```
+
+Start with `empezar/` ("get started"): it asks what kind of project
+you are working on, loads only the skills for that use, and before
+starting it recommends how to spend fewer tokens on that project,
+each recommendation with its reason. The agent adapts its language
+to the person using it: it replies in your language and at your
+level, even though the skills themselves are written in Spanish.
+Third-party skills are listed in `CATALOGO.md` with their official
+source; MIT-licensed ones may also be copied into this repo, always
+with credit and their license. MIT license overall.
+
 Skills para agentes de código, organizadas por el tipo de trabajo.
 Cada skill es una carpeta con un `SKILL.md`.
 
@@ -22,7 +41,9 @@ la carpeta de skills de tu agente.
 proyecto es (web, aplicaciones, edición, seguridad, administración, estudiar, legal o
 general), carga solo las skills de esa utilidad y, antes de trabajar,
 recomienda lo necesario para gastar menos tokens en ese proyecto,
-cada recomendación con su porqué.
+cada recomendación con su porqué. El agente adecúa el lenguaje al de
+la persona que lo usa: responde en su idioma y con su nivel, aunque
+las skills estén escritas en español.
 
 ## Web — páginas y aplicaciones web
 
