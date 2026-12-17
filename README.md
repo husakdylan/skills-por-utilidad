@@ -30,3 +30,7 @@ Vacía por ahora.
 
 - `example_first_rule_clarification` — confirmar a qué se refiere un pedido
   ambiguo con un ejemplo concreto antes de ofrecer opciones o implementar.
+
+Referencia externa: [mattpocock/skills](https://github.com/mattpocock/skills),
+colección de skills de ingeniería y productividad (MIT), instalable con
+`npx skills add mattpocock/skills`.
