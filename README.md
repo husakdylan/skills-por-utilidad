@@ -5,7 +5,7 @@ Cada skill es una carpeta con un `SKILL.md`: copiala a tu proyecto
 (por ejemplo a `.agents/skills/`) o a la carpeta de skills de tu agente.
 
 **Empezá por `empezar/`**: es la skill principal. Pregunta para qué
-proyecto es (web, aplicaciones, edición, seguridad, administración, legal o
+proyecto es (web, aplicaciones, edición, seguridad, administración, estudiar, legal o
 general) y carga solo las
 skills de esa utilidad.
 
@@ -58,6 +58,14 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
 - `panel-claro` — resumen con pendientes importantes y tarjetas cortas.
 - `usuarios-sin-borrar` — cuentas que se desactivan, no se borran.
 - `copias-y-registro` — copias probadas restaurando y registro de acciones.
+
+## Estudiar — aprender y preparar exámenes
+
+- `roadmap` — el camino por etapas para aprender algo nuevo.
+- `resumen-claro` — resumir en simple sin inventar.
+- `practicar` — ejercicios de a uno con corrección explicada.
+- `repasar` — tarjetas con repaso espaciado.
+- `plan-de-estudio` — repartir temas según fecha y tiempo real.
 
 ## Legal — términos, privacidad y licencias
 

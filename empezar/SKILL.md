@@ -16,8 +16,9 @@ proyecto es y cargá solo las skills de esa utilidad.
 > 3. Edición de video, audio o imagen
 > 4. Seguridad (login, permisos, secretos)
 > 5. Administración (panel, usuarios, copias)
-> 6. Legal (términos, privacidad, licencias)
-> 7. Otra cosa / reglas de trabajo en general
+> 6. Estudiar (aprender algo, preparar un examen)
+> 7. Legal (términos, privacidad, licencias)
+> 8. Otra cosa / reglas de trabajo en general
 
 Si ya se sabe por el contexto, no preguntes de nuevo: confirmá en una
 línea («esto es web, uso las skills de web») y seguí.
@@ -38,6 +39,8 @@ línea («esto es web, uso las skills de web») y seguí.
   `descargar-seguro`.
 - **Administración** (`administracion/`): `panel-claro`,
   `usuarios-sin-borrar`, `copias-y-registro`.
+- **Estudiar** (`estudiar/`): `roadmap`, `resumen-claro`, `practicar`,
+  `repasar`, `plan-de-estudio`.
 - **Legal** (`legal/`): `legal-basico`.
 - **General** (`general/`): `preguntar-antes`, `subir-con-ok`,
   `example-first-rule-clarification`, `ahorrar-tokens`, `antes-de-pagar`, y las externas
