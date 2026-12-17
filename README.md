@@ -11,6 +11,10 @@ Cada skill es una carpeta con un `SKILL.md`: copiala a tu proyecto
   coincida con el preview aprobado.
 - `deployment_environment_verification` — confirmar que local, preview
   y producción apuntan a la base y al proyecto correctos antes de probar.
+- `identidad-propia` — páginas con identidad propia, sin plantilla.
+- `auditar-interfaz` — auditar accesibilidad, claridad y responsive.
+- `react-rapido` — React/Next.js rápido y simple, medido.
+- `componentes-correctos` — usar bien una biblioteca de componentes.
 
 Skills externas que uso en proyectos web, desde su fuente oficial:
 `frontend-design` (anthropics/skills), `web-design-guidelines`,
