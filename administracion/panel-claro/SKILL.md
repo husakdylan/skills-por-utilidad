@@ -1,6 +1,6 @@
 ---
 name: panel-claro
-description: Panel de administración que de un vistazo dice qué necesita atención: pendientes importantes y tarjetas cortas, sin repetir lo de otros roles. Usar al diseñar un panel o resumen de admin.
+description: "Panel de administración que de un vistazo dice qué necesita atención: pendientes importantes y tarjetas cortas, sin repetir lo de otros roles. Usar al diseñar un panel o resumen de admin."
 ---
 
 # Panel Claro

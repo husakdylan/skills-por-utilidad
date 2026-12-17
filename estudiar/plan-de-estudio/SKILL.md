@@ -1,6 +1,6 @@
 ---
 name: plan-de-estudio
-description: Repartir los temas según la fecha del examen o entrega y el tiempo real por día, con descansos y margen. Usar cuando hay una fecha límite y varios temas para preparar.
+description: "Repartir los temas según la fecha del examen o entrega y el tiempo real por día, con descansos y margen. Usar cuando hay una fecha límite y varios temas para preparar."
 ---
 
 # Plan de Estudio

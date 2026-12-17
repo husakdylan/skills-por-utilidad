@@ -1,6 +1,6 @@
 ---
 name: repasar
-description: Tarjetas de pregunta y respuesta con repaso espaciado — lo que sale mal vuelve antes, lo que sale bien se espacia. Usar para memorizar y mantener temas ya estudiados.
+description: "Tarjetas de pregunta y respuesta con repaso espaciado — lo que sale mal vuelve antes, lo que sale bien se espacia. Usar para memorizar y mantener temas ya estudiados."
 ---
 
 # Repasar

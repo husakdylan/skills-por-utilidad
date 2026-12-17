@@ -1,6 +1,6 @@
 ---
 name: preguntar-antes
-description: Antes de diseñar, reorganizar o cambiar algo que la persona va a ver, preguntar con opciones y el porqué de la recomendación; la persona elige. Usar antes de cambios de diseño u organización.
+description: "Antes de diseñar, reorganizar o cambiar algo que la persona va a ver, preguntar con opciones y el porqué de la recomendación; la persona elige. Usar antes de cambios de diseño u organización."
 ---
 
 # Preguntar Antes

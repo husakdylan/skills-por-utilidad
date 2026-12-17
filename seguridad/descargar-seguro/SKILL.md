@@ -1,6 +1,6 @@
 ---
 name: descargar-seguro
-description: Descargar e instalar desde la terminal de forma segura y verificable: fuente oficial, leer antes de ejecutar, huella verificada, versión fija y permisos mínimos. Usar al descargar herramientas o scripts.
+description: "Descargar e instalar desde la terminal de forma segura y verificable: fuente oficial, leer antes de ejecutar, huella verificada, versión fija y permisos mínimos. Usar al descargar herramientas o scripts."
 ---
 
 # Descargar Seguro

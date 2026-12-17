@@ -1,6 +1,6 @@
 ---
 name: publicar-windows
-description: Entregar una aplicación de Windows que cualquiera pueda bajar y abrir: compilación, instalador, firma, SmartScreen y actualizaciones. Usar al publicar o distribuir un .exe.
+description: "Entregar una aplicación de Windows que cualquiera pueda bajar y abrir: compilación, instalador, firma, SmartScreen y actualizaciones. Usar al publicar o distribuir un .exe."
 ---
 
 # Publicar en Windows

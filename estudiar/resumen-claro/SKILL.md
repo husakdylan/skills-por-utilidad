@@ -1,6 +1,6 @@
 ---
 name: resumen-claro
-description: Resumir un texto, apunte o clase en simple, con las ideas clave y un ejemplo, sin inventar lo que el material no dice. Usar para estudiar de un apunte largo o preparar un tema.
+description: "Resumir un texto, apunte o clase en simple, con las ideas clave y un ejemplo, sin inventar lo que el material no dice. Usar para estudiar de un apunte largo o preparar un tema."
 ---
 
 # Resumen Claro

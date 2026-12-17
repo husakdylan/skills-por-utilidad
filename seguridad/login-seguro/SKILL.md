@@ -1,6 +1,6 @@
 ---
 name: login-seguro
-description: Diseñar el ingreso a una página o aplicación preguntando primero si es cerrada o abierta, y según eso: registro, contraseñas temporales, sesiones, 2FA y límites de intentos. Usar al crear o revisar un login.
+description: "Diseñar el ingreso a una página o aplicación preguntando primero si es cerrada o abierta, y según eso: registro, contraseñas temporales, sesiones, 2FA y límites de intentos. Usar al crear o revisar un login."
 ---
 
 # Login Seguro

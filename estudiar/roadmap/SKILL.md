@@ -1,6 +1,6 @@
 ---
 name: roadmap
-description: Armar el camino para aprender algo nuevo por etapas, desde el nivel actual hasta la meta, con un proyecto chico por etapa. Usar cuando alguien quiere aprender un tema, lenguaje, herramienta o profesión y no sabe por dónde empezar ni qué sigue.
+description: "Armar el camino para aprender algo nuevo por etapas, desde el nivel actual hasta la meta, con un proyecto chico por etapa. Usar cuando alguien quiere aprender un tema, lenguaje, herramienta o profesión y no sabe por dónde empezar ni qué sigue."
 ---
 
 # Roadmap

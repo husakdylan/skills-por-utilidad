@@ -1,6 +1,6 @@
 ---
 name: subir-con-ok
-description: Nada se publica sin preview y aprobación explícita de la persona dueña: tandas chicas verificadas y nombrar todo lo que va a subir. Usar antes de publicar o subir cambios a un repo.
+description: "Nada se publica sin preview y aprobación explícita de la persona dueña: tandas chicas verificadas y nombrar todo lo que va a subir. Usar antes de publicar o subir cambios a un repo."
 ---
 
 # Subir con OK

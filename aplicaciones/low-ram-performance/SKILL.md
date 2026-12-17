@@ -1,6 +1,6 @@
 ---
 name: low-ram-performance
-description: Make a desktop app run well on modest machines (for example 8 GB of RAM shared with a game or browser): measured memory budget, shared buffers and bounded queues. Use when performance or memory is constrained.
+description: "Make a desktop app run well on modest machines (for example 8 GB of RAM shared with a game or browser): measured memory budget, shared buffers and bounded queues. Use when performance or memory is constrained."
 ---
 
 # Low-RAM Performance

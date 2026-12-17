@@ -1,6 +1,6 @@
 ---
 name: clips-desde-largo
-description: Sacar videos cortos que se entienden solos desde un video largo, una clase o un vivo. Usar al recortar clips de material largo.
+description: "Sacar videos cortos que se entienden solos desde un video largo, una clase o un vivo. Usar al recortar clips de material largo."
 ---
 
 # Clips desde un Largo

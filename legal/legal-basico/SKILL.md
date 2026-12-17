@@ -1,6 +1,6 @@
 ---
 name: legal-basico
-description: Lo legal básico de un proyecto propio — términos, privacidad, cookies y licencias — en simple y sin inventar. Usar al publicar una página, aplicación o repositorio, o al revisar textos legales. No reemplaza a un abogado.
+description: "Lo legal básico de un proyecto propio — términos, privacidad, cookies y licencias — en simple y sin inventar. Usar al publicar una página, aplicación o repositorio, o al revisar textos legales. No reemplaza a un abogado."
 ---
 
 # Legal Básico

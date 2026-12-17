@@ -1,6 +1,6 @@
 ---
 name: empezar
-description: Skill principal: preguntar para qué proyecto es (web, aplicaciones, edición, seguridad, administración o general) y cargar solo las skills de esa utilidad. Usar al empezar a trabajar con este repo de skills.
+description: "Skill principal: preguntar para qué proyecto es (web, aplicaciones, edición, seguridad, administración o general) y cargar solo las skills de esa utilidad. Usar al empezar a trabajar con este repo de skills."
 ---
 
 # Empezar

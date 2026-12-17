@@ -1,6 +1,6 @@
 ---
 name: deployment-environment-verification
-description: Confirm local, preview and production point to the correct database and project before testing or changing data. Use before verifying a deployment or running anything against an environment.
+description: "Confirm local, preview and production point to the correct database and project before testing or changing data. Use before verifying a deployment or running anything against an environment."
 ---
 
 # Deployment Environment Verification

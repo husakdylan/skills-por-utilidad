@@ -1,6 +1,6 @@
 ---
 name: auditar-interfaz
-description: Auditar una interfaz web ya hecha (accesibilidad, claridad, consistencia, responsive y rendimiento percibido) y listar qué corregir ordenado por impacto, sin corregir sin que el dueño elija. Usar al revisar una página o app web existente.
+description: "Auditar una interfaz web ya hecha (accesibilidad, claridad, consistencia, responsive y rendimiento percibido) y listar qué corregir ordenado por impacto, sin corregir sin que el dueño elija. Usar al revisar una página o app web existente."
 ---
 
 # Auditar Interfaz

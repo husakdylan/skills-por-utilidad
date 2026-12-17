@@ -1,6 +1,6 @@
 ---
 name: example-first-rule-clarification
-description: Confirm what an ambiguous request refers to with a concrete example or screen before offering options, planning or implementing. Use when a short request could mean a section, a rule or something else.
+description: "Confirm what an ambiguous request refers to with a concrete example or screen before offering options, planning or implementing. Use when a short request could mean a section, a rule or something else."
 ---
 
 # Example-First Rule Clarification

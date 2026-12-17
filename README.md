@@ -1,8 +1,22 @@
 # Skills por utilidad
 
 Skills para agentes de código, organizadas por el tipo de trabajo.
-Cada skill es una carpeta con un `SKILL.md`: copiala a tu proyecto
-(por ejemplo a `.agents/skills/`) o a la carpeta de skills de tu agente.
+Cada skill es una carpeta con un `SKILL.md`.
+
+## Instalar desde la terminal
+
+```bash
+npx skills add husakdylan/skills-por-utilidad
+```
+
+El instalador te deja elegir cuáles y para qué agente. Opciones útiles:
+
+- `--list` — ver qué skills trae, sin instalar nada.
+- `--skill roadmap` — instalar solo esa.
+- `-g` — instalar para todos tus proyectos, no solo el actual.
+
+También podés copiar cualquier carpeta a mano a `.agents/skills/` o a
+la carpeta de skills de tu agente.
 
 **Empezá por `empezar/`**: es la skill principal. Pregunta para qué
 proyecto es (web, aplicaciones, edición, seguridad, administración, estudiar, legal o

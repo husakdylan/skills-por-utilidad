@@ -1,6 +1,6 @@
 ---
 name: miniatura-clara
-description: Hacer una portada o miniatura que se entiende en chico, en el celular, entre muchas otras: poco texto, contraste y tema grande. Usar al crear miniaturas o portadas de video.
+description: "Hacer una portada o miniatura que se entiende en chico, en el celular, entre muchas otras: poco texto, contraste y tema grande. Usar al crear miniaturas o portadas de video."
 ---
 
 # Miniatura Clara

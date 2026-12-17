@@ -1,6 +1,6 @@
 ---
 name: practicar
-description: Ejercicios y preguntas de práctica de a una, con corrección que explica el porqué y sin dar la respuesta de entrada. Usar para preparar un examen o fijar un tema aprendido.
+description: "Ejercicios y preguntas de práctica de a una, con corrección que explica el porqué y sin dar la respuesta de entrada. Usar para preparar un examen o fijar un tema aprendido."
 ---
 
 # Practicar

@@ -1,6 +1,6 @@
 ---
 name: errores-claros
-description: Que la aplicación avise en simple qué falló y qué hacer, sin códigos raros ni mensajes de programador. Usar al diseñar mensajes de error en cualquier app o página.
+description: "Que la aplicación avise en simple qué falló y qué hacer, sin códigos raros ni mensajes de programador. Usar al diseñar mensajes de error en cualquier app o página."
 ---
 
 # Errores Claros

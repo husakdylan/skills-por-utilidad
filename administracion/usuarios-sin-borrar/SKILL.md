@@ -1,6 +1,6 @@
 ---
 name: usuarios-sin-borrar
-description: Administrar cuentas sin perder historial ni dejar a nadie afuera por error: crear, desactivar y resetear sin borrar, y que nadie se quite su propio admin. Usar al gestionar usuarios.
+description: "Administrar cuentas sin perder historial ni dejar a nadie afuera por error: crear, desactivar y resetear sin borrar, y que nadie se quite su propio admin. Usar al gestionar usuarios."
 ---
 
 # Usuarios sin Borrar

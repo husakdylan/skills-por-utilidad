@@ -1,6 +1,6 @@
 ---
 name: antes-de-pagar
-description: Si una herramienta, servicio o descarga necesita registro o pago, avisar antes y recomendar con opciones comparando gratis contra pago; nunca registrar ni cargar tarjeta sin OK. Usar antes de recomendar servicios pagos o con registro.
+description: "Si una herramienta, servicio o descarga necesita registro o pago, avisar antes y recomendar con opciones comparando gratis contra pago; nunca registrar ni cargar tarjeta sin OK. Usar antes de recomendar servicios pagos o con registro."
 ---
 
 # Antes de Pagar

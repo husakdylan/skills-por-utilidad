@@ -1,6 +1,6 @@
 ---
 name: revisar-links
-description: Verificar que un enlace sea el sitio verdadero: dominio real, letras cambiadas, acortadores, redirecciones y urgencia falsa. Usar antes de abrir un link o cargar datos en una página.
+description: "Verificar que un enlace sea el sitio verdadero: dominio real, letras cambiadas, acortadores, redirecciones y urgencia falsa. Usar antes de abrir un link o cargar datos en una página."
 ---
 
 # Revisar Links

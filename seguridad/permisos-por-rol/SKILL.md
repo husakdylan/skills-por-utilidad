@@ -1,6 +1,6 @@
 ---
 name: permisos-por-rol
-description: Cada rol ve y hace solo lo suyo, verificado en el servidor y nunca solo escondiendo botones. Usar en plataformas con roles como admin, profesor y estudiante.
+description: "Cada rol ve y hace solo lo suyo, verificado en el servidor y nunca solo escondiendo botones. Usar en plataformas con roles como admin, profesor y estudiante."
 ---
 
 # Permisos por Rol

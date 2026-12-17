@@ -1,6 +1,6 @@
 ---
 name: rendered-ui-verification
-description: Verify a visual UI fix in every instance and context where the component appears (light/dark, desktop/mobile, expanded/collapsed) and that production matches the approved preview. Use after changing shared UI components or styles.
+description: "Verify a visual UI fix in every instance and context where the component appears (light/dark, desktop/mobile, expanded/collapsed) and that production matches the approved preview. Use after changing shared UI components or styles."
 ---
 
 # Rendered UI Verification

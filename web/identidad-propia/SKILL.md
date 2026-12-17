@@ -1,6 +1,6 @@
 ---
 name: identidad-propia
-description: Crear o rediseñar una página o interfaz web con identidad propia desde su tema, sin que parezca una plantilla genérica. Usar al diseñar o rediseñar sitios e interfaces.
+description: "Crear o rediseñar una página o interfaz web con identidad propia desde su tema, sin que parezca una plantilla genérica. Usar al diseñar o rediseñar sitios e interfaces."
 ---
 
 # Identidad Propia

@@ -1,6 +1,6 @@
 ---
 name: secretos-seguros
-description: Tratar claves y archivos privados como secretos: fuera del código y del repo, .env protegido y archivos privados nunca con enlace público. Usar al manejar claves, tokens o archivos privados.
+description: "Tratar claves y archivos privados como secretos: fuera del código y del repo, .env protegido y archivos privados nunca con enlace público. Usar al manejar claves, tokens o archivos privados."
 ---
 
 # Secretos Seguros
