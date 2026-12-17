@@ -4,6 +4,11 @@ Skills para agentes de código, organizadas por el tipo de trabajo.
 Cada skill es una carpeta con un `SKILL.md`: copiala a tu proyecto
 (por ejemplo a `.agents/skills/`) o a la carpeta de skills de tu agente.
 
+**Empezá por `empezar/`**: es la skill principal. Pregunta para qué
+proyecto es (web, aplicaciones, edición, seguridad, administración o
+general) y carga solo las
+skills de esa utilidad.
+
 ## Web — páginas y aplicaciones web
 
 - `rendered_ui_verification` — verificar arreglos visuales en todas las
@@ -29,16 +34,52 @@ Skills externas que uso en proyectos web, desde su fuente oficial:
   contraseñas: cifradas localmente y con reconexión por destino.
 - `low-ram-performance` — presupuesto de memoria medido y buffers
   compartidos para PCs con poca RAM.
+- `publicar-windows` — entregar un `.exe` que cualquiera pueda abrir.
+- `errores-claros` — errores en simple: qué pasó y qué hacer.
 
 ## Edición — video, audio e imagen
 
-Vacía por ahora.
+- `editar-corto` — grabación cruda a Short/Reel/TikTok con motor liviano (Python + ffmpeg).
+- `clips-desde-largo` — cortos que se entienden solos, desde un video largo.
+- `miniatura-clara` — portada que se entiende en chico.
+
+## Seguridad — login, permisos y secretos
+
+- `login-seguro` — primero preguntar si la página o aplicación es
+  cerrada o abierta, y diseñar el ingreso según eso.
+- `permisos-por-rol` — cada rol ve solo lo suyo, verificado en el servidor.
+- `secretos-seguros` — claves fuera del código y archivos privados.
+- `revisar-archivos` — verificar que un archivo no traiga virus ni cosas raras.
+- `revisar-links` — verificar que un enlace sea el sitio verdadero.
+- `descargar-seguro` — descargar de la terminal seguro y verificable.
+
+## Administración — panel, usuarios y copias
+
+- `panel-claro` — resumen con pendientes importantes y tarjetas cortas.
+- `usuarios-sin-borrar` — cuentas que se desactivan, no se borran.
+- `copias-y-registro` — copias probadas restaurando y registro de acciones.
 
 ## General — reglas de trabajo
 
 - `example_first_rule_clarification` — confirmar a qué se refiere un pedido
   ambiguo con un ejemplo concreto antes de ofrecer opciones o implementar.
+- `preguntar-antes` — preguntas con recomendación antes de diseñar o cambiar.
+- `subir-con-ok` — preview y aprobación antes de publicar.
+- `ahorrar-tokens` — leer solo lo necesario y responder lo que importa.
+- `antes-de-pagar` — avisar si pide registro o pago y recomendar con opciones.
 
-Referencia externa: [mattpocock/skills](https://github.com/mattpocock/skills),
+Externas copiadas con crédito en `general/externas/`: Matt Pocock y
+Ponytail. Referencia externa: [mattpocock/skills](https://github.com/mattpocock/skills),
 colección de skills de ingeniería y productividad (MIT), instalable con
 `npx skills add mattpocock/skills`.
+
+## Catálogo externo
+
+En `CATALOGO.md` están las skills de otros autores por utilidad, con su
+fuente oficial y comando de instalación. Las de licencia MIT también
+pueden estar copiadas en el repo, siempre con crédito y su licencia.
+
+## Licencia
+
+MIT. Las skills copiadas de otros autores conservan su licencia original,
+que va en su carpeta.

@@ -18,6 +18,12 @@ copiadas en este repo, con crédito; las demás solo se referencian.
   Fuente: https://github.com/vercel-labs/agent-skills
 - `shadcn` — componentes shadcn/ui.
   Fuente: https://github.com/shadcn-ui/ui
+- Colección `bergside/awesome-design-skills` (MIT) — 67 sistemas de diseño listos para usar (minimal, brutalism, glassmorphism, retro y más).
+  Fuente: https://github.com/bergside/awesome-design-skills
+  Instalar uno: `npx typeui.sh pull <nombre>`
+- `web-design-engineer` de `ConardLi/garden-skills` (MIT) — diseño front-end con recetas de estilo.
+  Fuente: https://github.com/ConardLi/garden-skills
+  Instalar: `npx skills add ConardLi/garden-skills`
 
 ## General
 
@@ -31,10 +37,25 @@ Copiadas en `general/externas/mattpocock/`, con su licencia:
 - `diagnosing-bugs` — depurar con un método, paso a paso.
 - `code-review` — revisión del código en dos ejes: estándares y spec.
 
+- `ponytail` de DietrichGebert (MIT) — escribir solo el código que la
+  tarea necesita; auditoría y revisión incluidas. Copiada en
+  `general/externas/ponytail/`.
+  Fuente: https://github.com/DietrichGebert/ponytail
+
+Otras colecciones generales, solo como referencia:
+
+- `VoltAgent/claude-code-skills` (MIT) — lista curada de más de 1000 skills oficiales y de la comunidad.
+  Fuente: https://github.com/VoltAgent/claude-code-skills
+- `TerminalSkills/skills` (Apache-2.0) — biblioteca de skills sueltas: PDF, Excel, seguridad, CI/CD y más.
+  Fuente: https://github.com/TerminalSkills/skills
+  Instalar una: `npx terminal-skills install <nombre>`
+
 ## Aplicaciones
 
 Todavía sin referencias externas; las skills propias están en `aplicaciones/`.
 
 ## Edición
 
-Todavía sin referencias externas.
+- [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills) — pack completo para guionar, editar y publicar Shorts, Reels, TikTok y YouTube, con motor propio (MIT). `npx skills add Melvynx/video-agent-skills`
+- De `ConardLi/garden-skills` (MIT): `motion-showreel` (video corto generado por código), `web-video-presentation` (presentaciones web grabables como video), `gpt-image-2` (imágenes), `figure-studio` (diagramas) y `sound-studio` (sonido).
+  Fuente: https://github.com/ConardLi/garden-skills
